@@ -27,7 +27,7 @@
     <color name="my_color_surface_variant">#EEEEEE</color>
     <color name="color_on_surface_variant">#666666</color>
 
-    <color name="tool_bar_header">#4259D8</color>
+    <color name="toolbar_header_color">#4259D8</color>
 
     <color name="color_disabled">#888888</color>
     <color name="label_color">#6699CC</color>
